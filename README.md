@@ -121,4 +121,4 @@ Use at your own risk. Back up your save before running anything; export it or co
 
 ## License
 
-This project is licensed under the [MIT License](./LICENSE).
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.

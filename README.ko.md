@@ -2,9 +2,7 @@
 
 단일 플레이어 축구 커리어 게임 세이브를 편집하고 리롤하는 개인용 브라우저 도구입니다.
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/OWNER/REPO)
-
-> **TODO:** Codespaces 배지의 `OWNER/REPO`를 실제 GitHub 소유자와 저장소 이름으로 변경하세요.
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/RICHHOMIEGWON/RICHHOMIEGWON)
 
 ## 이것은 무엇이며 무엇이 아닌가
 

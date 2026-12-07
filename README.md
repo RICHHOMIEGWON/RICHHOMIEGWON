@@ -2,9 +2,7 @@
 
 Personal browser tools for editing and rerolling a single-player football career game save.
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/OWNER/REPO)
-
-> **TODO:** Replace `OWNER/REPO` in the Codespaces badge with the repository's actual GitHub owner and name.
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/RICHHOMIEGWON/RICHHOMIEGWON)
 
 ## What this is / is not
 

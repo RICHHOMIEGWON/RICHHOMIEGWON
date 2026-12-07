@@ -121,4 +121,4 @@ Use at your own risk. Back up your save before running anything; export it or co
 
 ## License
 
-**TODO:** Choose and add a license (MIT is one possible option).
+This project is licensed under the [MIT License](./LICENSE).

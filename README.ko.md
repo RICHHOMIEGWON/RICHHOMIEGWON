@@ -121,4 +121,4 @@ JSON.parse(localStorage.getItem('second-life-football-life-v2'))
 
 ## 라이선스
 
-**TODO:** 라이선스를 선택하고 추가하세요. (MIT는 한 가지 선택지입니다.)
+이 프로젝트는 [MIT 라이선스](./LICENSE)에 따라 배포됩니다.

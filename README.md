@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=180&section=header&text=RICHHOMIEGWON&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=Personal%20Browser%20Automation%20%26%20Utility%20Hub&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="RICHHOMIEGWON Banner" />
+  <img src="./assets/banner.svg" width="100%" alt="RICHHOMIEGWON Banner" />
 
   <p>
     <a href="README.md"><img src="https://img.shields.io/badge/Lang-English-2563eb?style=for-the-badge" alt="English" /></a>

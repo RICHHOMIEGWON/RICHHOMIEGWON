@@ -37,10 +37,11 @@
 1. 모노레포를 다운로드합니다. (우측 상단 **Code → Download ZIP** 후 압축 해제, 또는 `git clone`)
    ```bash
    git clone https://github.com/RICHHOMIEGWON/RICHHOMIEGWON.git
+   cd RICHHOMIEGWON/fmkorea-hotdeal-watcher
    ```
 2. 크롬 주소창에 `chrome://extensions` 를 입력해 이동합니다.
 3. 우측 상단의 **개발자 모드** 스위치를 켭니다.
-4. 좌측 상단의 **압축해제된 확장 프로그램을 로드합니다**를 클릭하고 저장소의 `fmkorea-hotdeal-watcher` 폴더를 선택합니다.
+4. 좌측 상단의 **압축해제된 확장 프로그램을 로드합니다**를 클릭하고 현재 폴더(`fmkorea-hotdeal-watcher`)를 선택합니다.
 5. 크롬 툴바의 확장 프로그램 아이콘(퍼즐 모양)에서 **POORHOMIEGWON**을 열어 **알림 테스트**와 **지금 확인**을 눌러 동작을 확인합니다.
 
 ---

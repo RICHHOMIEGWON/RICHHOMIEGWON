@@ -68,8 +68,19 @@ Two independent, equally prominent browser utility projects maintained under a s
 
 ```text
 RICHHOMIEGWON/
+├── assets/                    # Shared repository artwork
 ├── kickru-tools/              # Kickru save editor, award editor & Tampermonkey reroller
 ├── fmkorea-hotdeal-watcher/   # FMKorea hotdeal background monitor (Chrome Manifest V3)
 ├── .github/workflows/         # Independent CI pipelines per project
 └── LICENSE                    # MIT License (applies to all projects)
 ```
+
+## ⚡ Quick Start
+
+1. Clone this repository and enter `RICHHOMIEGWON/`.
+2. Set up Kickru userscripts using [`kickru-tools/README.md`](./kickru-tools/README.md).
+3. Load `fmkorea-hotdeal-watcher/` as an unpacked extension from `chrome://extensions`.
+
+---
+
+Maintained by @RICHHOMIEGWON · MIT License

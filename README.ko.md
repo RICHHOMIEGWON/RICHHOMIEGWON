@@ -68,8 +68,19 @@
 
 ```text
 RICHHOMIEGWON/
+├── assets/                    # 저장소 공용 이미지
 ├── kickru-tools/              # Kickru 세이브 에디터, 수상 내역 에디터 및 Tampermonkey 리롤러
 ├── fmkorea-hotdeal-watcher/   # FMKorea 핫딜 백그라운드 모니터 (Chrome Manifest V3)
 ├── .github/workflows/         # 프로젝트별 독립 CI 파이프라인
 └── LICENSE                    # MIT 라이선스 (모든 프로젝트에 적용)
 ```
+
+## ⚡ 빠른 시작
+
+1. 저장소를 복제한 뒤 `RICHHOMIEGWON/` 폴더로 이동합니다.
+2. Kickru 사용자 스크립트는 [`kickru-tools/README.md`](./kickru-tools/README.md)를 참고하세요.
+3. `chrome://extensions`에서 `fmkorea-hotdeal-watcher/`를 압축해제된 확장 프로그램으로 로드하세요.
+
+---
+
+Maintained by @RICHHOMIEGWON · MIT License

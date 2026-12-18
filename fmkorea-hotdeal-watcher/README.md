@@ -34,10 +34,11 @@ A lightweight **Chrome Manifest V3 extension** that monitors the [FMKorea Hotdea
 1. Clone this monorepo (or download it with **Code → Download ZIP**):
    ```bash
    git clone https://github.com/RICHHOMIEGWON/RICHHOMIEGWON.git
+   cd RICHHOMIEGWON/fmkorea-hotdeal-watcher
    ```
 2. Open Chrome and go to `chrome://extensions`.
 3. Enable **Developer mode** (top-right toggle).
-4. Click **Load unpacked** and select this repository's `fmkorea-hotdeal-watcher` folder.
+4. Click **Load unpacked** and select the current (`fmkorea-hotdeal-watcher`) folder.
 5. Open the extension popup from the Chrome toolbar and click **알림 테스트** (Test Alert) and **지금 확인** (Scan Now).
 
 ---

@@ -1,0 +1,39 @@
+name: Validate & Build FMKorea Hotdeal Watcher
+
+on:
+  push:
+    branches: [main]
+    paths: ['fmkorea-hotdeal-watcher/**']
+  pull_request:
+    branches: [main]
+    paths: ['fmkorea-hotdeal-watcher/**']
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: fmkorea-hotdeal-watcher
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Validate manifest.json
+        run: node -e "JSON.parse(require('fs').readFileSync('manifest.json', 'utf8')); console.log('manifest.json OK')"
+
+      - name: Validate JavaScript syntax
+        run: node --check background.js offscreen.js popup.js
+
+      - name: Build Chrome Extension ZIP
+        run: bash scripts/build-zip.sh
+
+      - name: Upload Extension ZIP Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: FMKorea-hotdeal-watcher-extension
+          path: fmkorea-hotdeal-watcher/dist/POORHOMIEGWON-extension.zip

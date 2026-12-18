@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "POORHOMIEGWON - FMKorea 핫딜 감지기",
+  "version": "1.1.0",
+  "description": "에펨코리아 핫딜 게시판 전체 글의 초반 추천수/화력 급상승 및 댓글 '가격 오류' 키워드를 백그라운드로 감지해 알림을 보냅니다.",
+  "homepage_url": "https://github.com/RICHHOMIEGWON/RICHHOMIEGWON/tree/main/fmkorea-hotdeal-watcher",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "alarms",
+    "notifications",
+    "storage",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "https://www.fmkorea.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "POORHOMIEGWON - FMKorea 핫딜 감지기",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}

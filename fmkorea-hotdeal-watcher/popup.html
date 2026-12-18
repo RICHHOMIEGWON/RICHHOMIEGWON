@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body {
+      width: 270px; margin: 0; padding: 12px;
+      background: #0f172a; color: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 12px;
+    }
+    .row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .brand { display: flex; align-items: center; gap: 6px; font-weight: 700; }
+    .brand img { width: 16px; height: 16px; border-radius: 4px; }
+    .status {
+      color: #cbd5e1; line-height: 1.5; margin-bottom: 10px; min-height: 32px;
+      background: #1e293b; padding: 8px; border-radius: 6px;
+    }
+    .btns { display: flex; gap: 6px; }
+    button {
+      cursor: pointer; border: none; border-radius: 6px;
+      padding: 6px 8px; font-size: 11px; font-weight: 700; color: #fff;
+    }
+    #toggleBtn { padding: 3px 10px; }
+    #scanBtn { flex: 1; background: #334155; }
+    #testBtn { flex: 1; background: #2563eb; }
+    .footer {
+      margin-top: 8px; display: flex; justify-content: space-between;
+      font-size: 10px; color: #64748b;
+    }
+    .footer a { color: #94a3b8; text-decoration: none; }
+    .footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="row">
+    <div class="brand">
+      <img src="icons/icon16.png" alt="icon" />
+      <span>POORHOMIEGWON</span>
+    </div>
+    <button id="toggleBtn">ON</button>
+  </div>
+  <div id="status" class="status">상태 불러오는 중...</div>
+  <div class="btns">
+    <button id="scanBtn">지금 확인</button>
+    <button id="testBtn">알림 테스트</button>
+  </div>
+  <div class="footer">
+    <span>v1.1.0</span>
+    <a href="https://github.com/RICHHOMIEGWON/RICHHOMIEGWON/tree/main/fmkorea-hotdeal-watcher" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

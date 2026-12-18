@@ -3,12 +3,17 @@ name: Tests
 on:
   push:
     branches: [main]
+    paths: ['kickru-tools/**']
   pull_request:
     branches: [main]
+    paths: ['kickru-tools/**']
 
 jobs:
   test:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: kickru-tools
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
